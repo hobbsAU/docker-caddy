@@ -1,7 +1,7 @@
 FROM caddy:builder-alpine AS builder
 
 RUN xcaddy build \
-    --with github.com/caddyserver/forwardproxy@caddy2
+    --with github.com/caddyserver/forwardproxy
 
 FROM caddy:alpine
 

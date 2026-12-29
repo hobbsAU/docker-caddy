@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # The Caddy base images use floating tags; build.yml checks those daily.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
